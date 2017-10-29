@@ -1,5 +1,5 @@
 # Java
 
-## Tips & Tricks
+## HOWTOs
 
-* [[Selfsigned Certificate for Tomcat]]
+* [[How to Enable HTTPS on Tomcat]]
