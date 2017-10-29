@@ -2,14 +2,14 @@
 
 ### Operating Systems
 
-  * [[Unix|Unix]]
-  * [[Windows|Windows]]
-  * [[IRC|IRC]]
+  * [[Unix]]
+  * [[Windows]]
+  * [[IRC]]
 
 ### Applications
 
   * [[Trac (wiki, issue tracking)|Trac]]
-  * [[DokuWiki|DokuWiki]]
+  * [[DokuWiki]]
   * [[Music Player Daemon]]
   * [[RSync]]
 
@@ -17,20 +17,17 @@
 
 ### Programing Languages
 
-  * [[Java|Java]]
-  * [[dotNet|dotNet]]
-  * [[C++|CPP]]
-  * [[Perl|Perl]]
-  * [[Ruby|Ruby]]
+  * [[Java]]
+  * [[dotNet]]
+  * [[C++]]
+  * [[Perl]]
+  * [[Ruby]]
+  * [[Python]]
 
 ### Databases
 
-  * [[MySql|MySql]]
-  * [[PostgreSQL|PostgreSQL]]
-  * [[Oracle|Oracle]]
-  * [[IBM DB2|DB2]]
-  * [[SQL Server|SQLServer]]
-
-### Projects
-
-  * [[Wide Wall Projects|WideWallProjects]]
+  * [[MySql]]
+  * [[PostgreSQL]]
+  * [[Oracle]]
+  * [[IBM DB2]]
+  * [[SQL Server]]
