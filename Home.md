@@ -10,6 +10,7 @@
 
   * [[Trac (wiki, issue tracking)|Trac]]
   * [[DokuWiki|DokuWiki]]
+  * [[Music Player Daemon]]
 
 ## Software Development
 
