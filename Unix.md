@@ -6,3 +6,4 @@
 ## HOWTOs
 
 * [[NFS Sharing on Home Network]]
+* [[xFreeRDP Examples]]
