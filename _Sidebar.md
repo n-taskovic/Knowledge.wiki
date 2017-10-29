@@ -4,7 +4,7 @@
         * [[Windows]]
         * [[IRC]]
     * Applications
-        * [[Trac (wiki, issue tracking)|Trac]]
+        * [[Trac]]
         * [[DokuWiki]]
         * [[Music Player Daemon]]
         * [[RSync]]
