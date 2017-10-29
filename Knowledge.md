@@ -1,5 +1,3 @@
-# Knowledge Wiki
-
 ## System/Network Administration
 
 ### Operating Systems
