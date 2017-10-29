@@ -11,6 +11,7 @@
   * [[Trac (wiki, issue tracking)|Trac]]
   * [[DokuWiki|DokuWiki]]
   * [[Music Player Daemon]]
+  * [[RSync]]
 
 ## Software Development
 
