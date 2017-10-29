@@ -1,6 +1,6 @@
 * [[Linux]]
 * [[FreeBSD]]
-* [[Darwin]]
+* [[MacOS]]
 * [[OpenWrt]]
 
 ## HOWTOs
