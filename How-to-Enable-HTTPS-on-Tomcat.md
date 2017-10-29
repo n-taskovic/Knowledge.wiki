@@ -1,5 +1,3 @@
-# How to Enable HTTPS on Tomcat
-
 ### Generate Java Keystore With The Selfsigned Key
 
 Execute the following command and enter all the required data. Make sure that keystore and key passwords are the same.
